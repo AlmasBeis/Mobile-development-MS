@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Только для debug-сборки: заменяет src/main/res/xml/network_security_config.xml.
+  Разрешает HTTP на любой адрес, чтобы телефон в той же Wi-Fi сети мог обращаться к API
+  на компьютере по его IP (например http://192.168.123.3:4014/), который меняется от сети к сети.
+  Release-сборка использует основной файл: HTTP только для 10.0.2.2 и localhost.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
